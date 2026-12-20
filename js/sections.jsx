@@ -44,7 +44,7 @@ function Countdown({mobile, target}){
   </div>;
 }
 function Stats({mobile, stats, raceStart, strava, instagram}){
-  const items=[['miles',stats.miles,'miles run'],['steps',stats.steps,'steps taken'],['hours',stats.hours,'hours on my feet'],['runs',stats.runs,'training runs']];
+  const items=[['miles',stats.miles,'miles run'],['steps',stats.steps,'steps taken'],['elevation',stats.elevation,'feet of elevation'],['runs',stats.runs,'training runs']];
   const follow=[strava&&['Strava',strava],instagram&&['Instagram',instagram]].filter(Boolean);
   return <section id="stats" style={{background:'var(--pco-paper-2)'}}><div style={wrap(mobile)}>
   <H2 m={mobile}>Training stats</H2>
