@@ -42,4 +42,5 @@ site/
 
 ## Notes
 - React, ReactDOM and Babel load from unpkg (CDN). JSX is compiled in the browser; fine for a one-page site.
+- Training stats shows two diagrams under the four numbers: miles run against the ~2,800 miles across the USA, and feet of elevation against stacked Mount Everests (29,032 ft each). Both are drawn from the `stats.miles` and `stats.elevation` values in data.js (`MilesAcross` and `EverestStack` in `js/sections.jsx`), so they move whenever those numbers update.
 - Tax-deductible donate buttons link straight to `givingUrl` (UNC) or `wwpUrl` (Wounded Warrior Project) in data.js. "Donate in honor of Uncle Dave" in The why scrolls to those two blocks (`#charity`) so the visitor picks a cause; those two nonprofits are the only places donations go. The Venmo button opens an amount picker that deep-links into the Venmo app (`VenmoModal` in `js/sections.jsx`).
