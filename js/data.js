@@ -8,9 +8,11 @@ window.PCO_DATA = {
   stats: {
     miles: "1,995.8",
     steps: "4,884,014",
-    hours: "356.0",
+    elevation: "77,428",
     runs: "278"
   },
+  // Bookkeeping for the nightly COROS update, not shown on the site: total elevation gain in metres and the start time of the newest activity already counted.
+  elevationSync: { meters: 23600, through: 1797774308 },
   charity: { name: "UNC Health Foundation", fund: "Matthew I. Milowsky, MD Fund for Genitourinary Oncology" },
   givingUrl: "https://www.givecampus.com/schools/UNCChapelHill/blake-s-run-for-cancer/?a=14158959", // UNC giving page: where the bladder cancer research donate buttons link (opens in a new tab)
   wwpUrl: "https://communityfundraising.woundedwarriorproject.org/campaigns/100-miles-for-Veterans/donate", // Wounded Warrior Project giving page: where the "Donate through Wounded Warrior Project" button links (opens in a new tab)
