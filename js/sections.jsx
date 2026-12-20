@@ -57,7 +57,6 @@ function MilesAcross({mobile, miles}){
   const labelPos=pct>.82?{right:0}:pct<.18?{left:0}:{left:(pct*100)+'%',transform:'translateX(-50%)'};
   return <div>
     <H3 m={mobile} divider>{title}</H3>
-    <P size={mobile?16:undefined}>{miles} miles run in training. Coast to coast across the United States is roughly {USA_MILES.toLocaleString('en-US')} miles.</P>
     <div style={{maxWidth:600,marginTop:8}}>
       <div style={{position:'relative',height:24}}><span style={{position:'absolute',bottom:6,whiteSpace:'nowrap',fontFamily:'var(--font-display)',fontWeight:700,fontSize:18,lineHeight:1,color:'var(--pco-ink)',...labelPos}}>{miles} mi</span></div>
       <svg viewBox="0 0 600 372" role="img" aria-label={miles+' miles run, about '+shown+' percent of the roughly '+USA_MILES.toLocaleString('en-US')+' miles across the United States'} style={{display:'block',width:'100%',height:'auto',overflow:'visible'}}>
@@ -81,7 +80,6 @@ function EverestStack({mobile, feet}){
   const row={position:'absolute',left:0,right:0,display:'flex',alignItems:'center',gap:8};
   return <div>
     <H3 m={mobile} divider>{times===1?'One Mount Everest':times+' Mount Everests'} of climbing</H3>
-    <P size={mobile?16:undefined}>{feet} feet of elevation gained in training. Mount Everest stands {EVEREST_FT.toLocaleString('en-US')} feet tall, so that is like climbing it from sea level {times===1?'once':times+' times'}.</P>
     <div role="img" aria-label={feet+' feet of elevation gain, about '+times+' times the '+EVEREST_FT.toLocaleString('en-US')+' foot height of Mount Everest'} style={{position:'relative',height:top+total+2,marginTop:8,maxWidth:mobile?'100%':520}}>
       <svg aria-hidden="true" width={w} height={total} viewBox={'0 0 200 '+(count*120)} style={{position:'absolute',left:0,top:top,display:'block'}}>
         <defs><clipPath id="pco-everest-climbed"><rect x="0" y={(count-ratio)*120} width="200" height={ratio*120} /></clipPath></defs>
