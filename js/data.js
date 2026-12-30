@@ -7,7 +7,7 @@ window.PCO_DATA = {
   // Training stats section. Plain strings, formatted however you want them shown.
   stats: {
     miles: "2,086.0",
-    steps: "5,086,707",
+    steps: "5,086,780",
     elevation: "83,714",
     runs: "287"
   },
